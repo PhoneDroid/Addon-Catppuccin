@@ -1,4 +1,5 @@
-![Colour](resources/icons/catppuccinfc.png)
+<img src="resources/icons/catppuccinfc.png" alt="drawing" style="width:200px;"/>
+
 # Пакет тем и настроек Catppuccin
 
 Этот пакет содержит тёмную и светлую темы, соответствующие цветовой палитре [Catppuccin](https://catppuccin.com). 
