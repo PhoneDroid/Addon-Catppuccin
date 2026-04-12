@@ -1,21 +1,18 @@
-<img src="resources/icons/catppuccinfc.png" alt="drawing" style="width:200px;"/>
 
-# Пакет тем и настроек Catppuccin
+![Logo](resources/icons/catppuccin_themes.png)
+# Catppuccin Theme and Preference Pack
 
-Этот пакет содержит тёмную и светлую темы, соответствующие цветовой палитре [Catppuccin](https://catppuccin.com). 
-После установки вы можете выбрать и применить предпочитаемую тему CatppuccinLights или CatppuccinNights в разделе `Настройки > Общие`.  
+This package contains dark and light themes matching the [Catppuccin](https://catppuccin.com) color palette.
+Once installed, you can select and apply your preferred CatppuccinThemes (Lights or Nights) in the `Preferences > General` section.
 
-## Скрины
+## Screenshots
 
+### Bug Reports / Feedback
 
+Please report any issues in the [issue tracker](https://github.com/cnvuls/CatppuccinFC/issues).
 
-### Ошибки/Отзывы
+## Adaptation
+This is a fork of the [OpenTheme](https://github.com/obelisk79/OpenTheme) repository. They did the bulk of the work; I mainly adjusted the colors and styles to bring the Catppuccin experience here.
 
-Пожалуйста, сообщайте об ошибках в [issue](https://github.com/cnvuls/CatppuccinFC/issues).
-
-## Адаптация
-Это форк репозитория [OpenTheme](https://github.com/obelisk79/OpenTheme). Основную работу сделали они, я в основном настроил цвета и стили, потому что я подзаебался без нормальных тем от catppuccin.
-
-## Лицензия
-Лицензия этого проекта: [MIT](https://opensource.org/licenses/MIT)
-
+## License
+This project is licensed under the [MIT License](LICENSE).

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no" ?>
 <package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
-<name>CatppuccinFC</name>
+<name>CatppuccinThemes</name>
 <version>1.0.0</version>
 <date>2026-04-04</date>
-<description>Catppuccin theme and preference pack for FreeCAD</description>
-<maintainer email="hackhype321@gmail.com">error on line 1</maintainer>
-<license file="LICENSE">MIT</license>
-<icon>resources/icons/catppuccinfc.svg</icon>
+<description>Catppuccin theme and preference pack</description>
+<maintainer email="hackhype321@gmail.com">cnvuls</maintainer>
+<license>MIT</license>
+<icon>resources/icons/catppuccin_themes.svg</icon>
 <url type="repository" branch="main">https://github.com/cnvuls/CatppuccinFC</url>
 <url type="readme">https://github.com/cnvuls/CatppuccinFC/blob/main/README.md</url>
 <url type="bugtracker">https://github.com/cnvuls/CatppuccinFC/issues</url>
@@ -14,7 +14,7 @@
 <content>
   <preferencepack>
     <name>CatppuccinNights</name>
-    <description>A dark theme for FreeCAD based on the Catppuccin palette</description>
+    <description>A dark theme based on the Catppuccin palette</description>
     <type>Theme</type>
     <tag>dark</tag>
     <tag>catppuccin</tag>
@@ -24,7 +24,7 @@
   </preferencepack>
   <preferencepack>
     <name>CatppuccinLights</name>
-    <description>A light theme for FreeCAD based on the Catppuccin palette</description>
+    <description>A light theme based on the Catppuccin palette</description>
     <type>Theme</type>
     <tag>light</tag>
     <tag>catppuccin</tag>
